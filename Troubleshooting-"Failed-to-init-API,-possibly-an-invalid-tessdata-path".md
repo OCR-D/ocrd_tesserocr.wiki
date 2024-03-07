@@ -3,7 +3,7 @@ Failed to init API, possibly an invalid tessdata path
 ```
 
 - Check what path `ocrd-tesserocr-recognize -D` gives (the OCR-D module resource location)
-- This directory (usually a path ending with `tessdata´ below your venv) should contain:
+- This directory (usually a path ending with `tessdata` below your venv) should contain:
   - `*.traineddata`
   - *including* `osd.traineddata`
   - `config/`
