@@ -6,7 +6,8 @@ Failed to init API, possibly an invalid tessdata path
 - This directory (usually a path ending with `tessdata` below your venv) should contain:
   - `*.traineddata`
   - *including* `osd.traineddata`
-  - `config/`
+  - `configs/`
+  - `tessconfigs/`
 - Check those files for corruption
   - `ls -l` (We have seen empty - 0 byte - files)
   - Use `tesseract` with the specific model you'd like to use with `ocrd-tesserocr-recognize` later
